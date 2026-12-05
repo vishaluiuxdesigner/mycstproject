@@ -13,6 +13,18 @@
     img.addEventListener('error', fail);
   });
 
+  /* hero video: 4K on large / high-density screens, 1080p elsewhere */
+  const hv = $('#heroVid');
+  if (hv) {
+    if (reduce) { hv.removeAttribute('autoplay'); hv.pause(); }
+    else {
+      const px = Math.max(screen.width, screen.height) * (devicePixelRatio || 1);
+      const saver = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
+      if (px >= 2560 && !saver) { hv.src = hv.dataset.uhd; hv.load(); }
+      const p = hv.play(); if (p) p.catch(() => {});
+    }
+  }
+
   /* mobile nav */
   const nav = $('#nav'), burger = $('#burger');
   if (nav && burger) {
