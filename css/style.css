@@ -126,7 +126,7 @@ h2{font-size:clamp(34px,4.4vw,50px);font-weight:400;line-height:1.04;letter-spac
 .why{background:var(--soft2)}
 .why .grid3{align-items:end;margin-top:-140px}
 .why .head{margin-bottom:0;position:relative;z-index:1;max-width:420px}
-.tcard{position:relative;border-radius:24px;padding:29px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background-color:var(--navy)}
+.tcard{position:relative;border-radius:12px;overflow:hidden;padding:29px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background-color:var(--navy)}
 .tcard .ph{position:absolute;inset:0;background-color:var(--navy)}
 .tcard .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,22,29,.92) 0%,rgba(18,22,29,.55) 45%,rgba(18,22,29,.1) 100%)}
 .tcard>*:not(.ph){position:relative;z-index:1}
