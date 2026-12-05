@@ -1,39 +1,58 @@
 # Calicut Sky Tech (CST) — Website
 
-One-page website for **Calicut Sky Tech**, Kozhikode's mosquito-proofing experts since 2000.
+Static multi-page website for **Calicut Sky Tech**, Kozhikode's mosquito-proofing experts since 2000.
 Aluminium-framed insect screens for windows, doors, ventilators, pergolas and balconies across Kerala.
+
+No build step and no framework: plain HTML, one shared stylesheet and one shared script.
+Open `index.html` in a browser, or deploy the folder to any static host (Vercel, Netlify, GitHub Pages, cPanel).
+
+## Pages
+
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| About | `about.html` |
+| Services (overview) | `services.html` |
+| Window Insect Screens | `window-insect-screens.html` |
+| Mosquito Net Doors | `mosquito-net-doors.html` |
+| Ventilator Screens | `ventilator-screens.html` |
+| Pergola Mosquito Nets | `pergola-mosquito-nets.html` |
+| Balcony Enclosures | `balcony-enclosures.html` |
+| Commercial Projects | `commercial-mosquito-screens.html` |
+| Gallery (filter + lightbox) | `gallery.html` |
+| Areas served | `areas.html` |
+| Kozhikode / Malappuram / Kannur | `mosquito-net-kozhikode.html`, `mosquito-net-malappuram.html`, `mosquito-net-kannur.html` |
+| FAQ | `faq.html` |
+| Contact (form + map) | `contact.html` |
+| Privacy | `privacy.html` |
+| Not found | `404.html` |
 
 ## Structure
 
 ```
-index.html   # the whole site (HTML, CSS and JS in one file)
-images/      # photos used by the page
+*.html         pages
+css/style.css  all styles (typography, layout, components)
+js/main.js     menu, scroll effects, sliders, gallery, WhatsApp forms
+images/        photos
+favicon.svg    site icon
+vercel.json    clean URLs on Vercel (/about instead of /about.html)
+sitemap.txt    list of pages
 ```
 
-No build step: open `index.html` in a browser, or host the folder on any static host
-(GitHub Pages, Netlify, Vercel, cPanel).
+## Forms
 
-## Sections
-
-Header · Hero · Statement · Services · Work gallery · Our approach · Why CST · Mesh & frames ·
-Our promise · Pre-monsoon campaign · FAQ · Free estimate form (sends to WhatsApp) · Footer
+All estimate forms build a WhatsApp message to +91 99615 10000 — nothing is stored on a server.
 
 ## Replacing photos
 
-The current photos are sample stock images (Unsplash, plus one Wikimedia Commons mosquito photo).
-Replace them with CST's own installation photos by overwriting the file with the same name in `images/`:
-
-| File | Where it appears |
-| --- | --- |
-| `hero.jpg` | Hero background |
-| `window.jpg`, `door.jpg`, `vent.jpg`, `pergola.jpg`, `balcony.jpg`, `commercial.jpg` | Service cards (and hero card) |
-| `work1.jpg`, `work2.jpg`, `work3.jpg` | Work gallery slider |
-| `why1.jpg`, `why2.jpg`, `why3.jpg` | "Why CST" cards |
-| `band.jpg` | Pre-monsoon campaign band |
+Current photos are sample stock images (Unsplash, plus one Wikimedia Commons mosquito photo).
+Replace them with CST's own installation photos by overwriting the file with the same name in `images/`.
+Gallery photos are `images/g01.jpg` … `images/g16.jpg`; their captions and categories are in `gallery.html`.
 
 ## Still to confirm with the client
 
-- Service-area list in the footer
+- Service-area and locality lists
+- Product options on each service page (e.g. hinged / sliding / pleated types actually offered)
 - Opening hours
-- Starting price per sq.ft (FAQ currently points to WhatsApp)
-- Real Google reviews for the "Our promise" section
+- Starting price per sq.ft (pages currently point to WhatsApp for the price guide)
+- Real Google reviews and project photos

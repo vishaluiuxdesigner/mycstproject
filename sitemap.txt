@@ -1,0 +1,17 @@
+/index
+/about
+/services
+/window-insect-screens
+/mosquito-net-doors
+/ventilator-screens
+/pergola-mosquito-nets
+/balcony-enclosures
+/commercial-mosquito-screens
+/gallery
+/areas
+/mosquito-net-kozhikode
+/mosquito-net-malappuram
+/mosquito-net-kannur
+/faq
+/contact
+/privacy
