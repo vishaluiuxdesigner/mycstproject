@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calicut Sky Tech</title>
+<meta name="description" content="Calicut Sky Tech (CST) — Kozhikode's mosquito-proofing experts since 2000. Aluminium-framed insect screens for windows, doors, ventilators, pergolas and balconies across Kerala. Free site estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, premium home-improvement studio; confident, plain, local.
+IDEA: the reference template's editorial layout (Onest, big light headings, pill eyebrows, navy bands) carrying a mosquito-screen brand.
+PICTURE: full-bleed rounded photography; a fine mesh pattern is the brand texture and the logo.
+COLOUR and TYPE: white / #F6F7F9 / navy #1B2029 / charcoal #292929, one fresh green accent #2E9E6A; Onest 300–500.
+LAYOUT: header, hero with floating card, scroll-lit statement, services grid, work slider, sticky process, staggered trust cards, mesh guide, promise quotes, monsoon band, FAQ, estimate form, footer.
+*/
+:root{
+  --navy:#1B2029; --char:#292929; --ink:#1B2029; --body:#444C58; --muted:#525252; --faint:#B8B8B8;
+  --soft:#F6F7F9; --soft2:#EEF0F3; --green:#2E9E6A; --line:rgba(29,32,27,.1);
+  --sh:0 1px 2px rgba(29,32,27,.05);
+  --f:"Onest","Onest Placeholder","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.55 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+
+/* image frames: mesh pattern shows if a photo is missing */
+.ph{position:relative;overflow:hidden;background:#2a3140 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Cpath d='M0 .5H10M.5 0V10' stroke='%23ffffff' stroke-opacity='.10'/%3E%3C/svg%3E")}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.gone img{display:none}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;height:72px;padding:0 24px;background:#fff;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px;flex:none}
+.logo b{display:block;font-size:15px;font-weight:500;letter-spacing:.14em;line-height:1;color:var(--char)}
+.logo small{display:block;font-size:7.5px;font-weight:500;letter-spacing:.3em;color:#7a7a7a;margin-top:5px}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a{position:relative;font-size:14px;font-weight:500;line-height:22px;color:var(--muted);padding:6px 0}
+.nav a sup{font-size:9px;line-height:9px;letter-spacing:.36px;color:var(--faint);margin-left:3px;vertical-align:9px}
+.nav a.on{color:var(--char)}.nav a.on sup{color:#000}
+.nav a.on::after,.nav a:hover::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:#000}
+.nav .tel{padding-left:28px;border-left:1px solid #e5e5e5;color:var(--muted)}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer}
+.burger i{display:block;width:20px;height:1.5px;background:var(--char);margin:5px auto}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:6px;font-size:14.4px;font-weight:500;line-height:17.28px;letter-spacing:-.288px;padding:14px 19px 14px 22px;min-height:48px;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:14px;height:14px;flex:none}
+.btn.dk{background:#000;color:#fff}.btn.ch{background:var(--char);color:#fff;padding:12px 20px;font-size:14px;letter-spacing:-.28px}
+.btn.lt{background:var(--soft);color:var(--ink)}
+.btn.gr{background:var(--green);color:#fff}
+
+/* section scaffolding */
+.sec{padding:104px 48px}
+.wrap{max-width:1344px;margin:0 auto}
+.pill{display:inline-flex;align-items:center;gap:7px;background:#fff;border-radius:999px;box-shadow:var(--sh);padding:8px 12.9px 8px 14.4px;font-size:11px;font-weight:500;line-height:11px;letter-spacing:1.54px;text-transform:uppercase;color:var(--ink)}
+.pill.dkp{background:rgba(255,255,255,.12);box-shadow:none;color:#fff}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(34px,4.4vw,50px);font-weight:400;line-height:1.04;letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
+.lead{font-size:17px;line-height:1.55;letter-spacing:-.34px;color:var(--body);max-width:540px}
+.head{display:grid;gap:16px;justify-items:start;margin-bottom:64px}
+.head h2{max-width:720px}
+.head.c{justify-items:center;text-align:center}
+
+/* hero */
+.hero>img{position:absolute;inset:0}
+.hero{margin:0 24px;height:clamp(600px,calc(100vh - 90px),810px);border-radius:8px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,18,24,.72) 0%,rgba(14,18,24,.35) 45%,rgba(14,18,24,0) 75%),linear-gradient(0deg,rgba(14,18,24,.45),rgba(14,18,24,0) 50%)}
+.hero .in{position:absolute;z-index:2;left:45px;bottom:45px;max-width:640px;color:#fff}
+.eyebrow{font-size:13px;line-height:20px;letter-spacing:5.72px;text-transform:uppercase;margin-bottom:10px}
+.hero h1{font-size:clamp(42px,5.4vw,72px);font-weight:400;line-height:1.03;letter-spacing:.36px}
+.hero p{font-size:17px;line-height:1.5;margin:22px 0 28px;max-width:560px;color:rgba(255,255,255,.92)}
+.hcard{position:absolute;z-index:2;right:21px;bottom:45px;width:280px;background:#fff;border-radius:7px;padding:13px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.hcard .ph{height:139px;border-radius:6px}
+.hcard h3{font-size:19px;font-weight:400;line-height:20.52px;letter-spacing:-.76px;margin:14px 0 6px}
+.hcard p{font-size:14px;line-height:19.6px;letter-spacing:-.56px;color:var(--body);min-height:40px}
+.dots{display:flex;gap:4px;justify-content:flex-end;margin-top:12px}
+.dots i{width:4px;height:4px;border-radius:9px;background:#d4d4d4;transition:.3s}.dots i.on{background:#555;width:12px}
+
+/* statement */
+.stmt{padding:104px 48px;text-align:center}
+.stmt p{max-width:1000px;margin:0 auto;font-size:clamp(26px,2.9vw,41.6px);line-height:1.28;letter-spacing:-.02em;text-wrap:balance}
+.stmt p+p{margin-top:38px}
+.stmt .w{color:#C9CCD1;transition:color .35s}.stmt .w.lit{color:#000}
+
+/* services */
+.svc{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:#fff;border-radius:7px;padding:13px;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(29,32,27,.08)}
+.card .ph{aspect-ratio:409/281;border-radius:6px}
+.card .ph img{transition:transform .6s}.card:hover .ph img{transform:scale(1.04)}
+.card h3{font-size:19px;font-weight:400;line-height:20.52px;letter-spacing:-.76px;margin:15px 6px 8px}
+.card p{font-size:14px;line-height:20.3px;letter-spacing:-.56px;color:var(--body);margin:0 6px 8px}
+.center{display:flex;justify-content:center;margin-top:48px}
+
+/* work slider */
+.slider{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:8px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1344/760;max-height:78vh}
+.ctrl{position:absolute;left:24px;bottom:24px;display:flex;align-items:center;gap:4px;background:rgba(22,24,22,.76);border-radius:6px;padding:5.6px;color:#fff;backdrop-filter:blur(6px)}
+.ctrl button{width:40px;height:40px;border:0;background:none;color:#fff;cursor:pointer;border-radius:4px}
+.ctrl button:hover{background:rgba(255,255,255,.1)}
+.ctrl span{font-size:12.16px;letter-spacing:1.46px;min-width:56px;text-align:center}
+.feat{position:absolute;right:24px;bottom:24px;width:300px;background:rgba(251,250,247,.94);border-radius:7px;padding:20.8px}
+.feat small{display:block;font-size:10.56px;letter-spacing:1.69px;text-transform:uppercase;color:var(--char)}
+.feat b{display:block;font-size:16px;font-weight:500;line-height:24.8px;margin-top:6px}
+.feat span{font-size:12.8px;line-height:19.84px;color:var(--body)}
+.below{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;margin-top:24px}
+.below p{font-size:15px;line-height:1.6;color:var(--body);max-width:620px}
+.bars{display:flex;gap:8px;padding-top:10px}
+.bars button{width:38px;height:20px;border:0;background:none;cursor:pointer;padding:0;position:relative}
+.bars button::after{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:rgba(29,32,27,.16)}
+.bars button.on::after{background:var(--navy)}
+.note{font-size:13px;color:#8a9099;margin-top:14px}
+
+/* process */
+.proc{background:var(--navy);color:#fff}
+.proc .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.proc .stick{position:sticky;top:120px;align-self:start;display:grid;gap:18px;justify-items:start}
+.proc h2{color:#fff}.proc .lead{color:rgba(255,255,255,.72);max-width:440px}
+.steps{border-left:1px solid rgba(255,255,255,.14);padding-left:50px}
+.step{min-height:300px;padding-bottom:60px;opacity:.28;transition:opacity .5s}
+.step.on{opacity:1}
+.step span{font-size:12px;font-weight:500;letter-spacing:1.92px;color:var(--faint)}
+.step h3{font-size:24.48px;font-weight:400;line-height:1.08;letter-spacing:-.98px;margin:18px 0 16px}
+.step p{font-size:17px;line-height:1.6;color:rgba(255,255,255,.62);max-width:520px}
+
+/* why */
+.why{background:var(--soft2)}
+.why .grid3{align-items:end;margin-top:-140px}
+.why .head{margin-bottom:0;position:relative;z-index:1;max-width:420px}
+.tcard{position:relative;border-radius:24px;padding:29px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background-color:var(--navy)}
+.tcard .ph{position:absolute;inset:0;background-color:var(--navy)}
+.tcard .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,22,29,.92) 0%,rgba(18,22,29,.55) 45%,rgba(18,22,29,.1) 100%)}
+.tcard>*:not(.ph){position:relative;z-index:1}
+.tcard:nth-child(1){height:348px}.tcard:nth-child(2){height:438px}.tcard:nth-child(3){height:575px}
+.tcard .big{font-size:56px;font-weight:300;letter-spacing:-.04em;line-height:1;margin-bottom:auto;padding-top:4px}
+.tcard h3{font-size:24px;font-weight:400;line-height:1.08;letter-spacing:-.96px;margin-bottom:12px}
+.tcard p{font-size:15.2px;line-height:22.8px;color:rgba(255,255,255,.78);max-width:300px}
+
+/* mesh guide */
+.mesh .grid3{gap:20px}
+.mcard{border:1px solid var(--line);border-radius:7px;padding:28px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.swatch{height:120px;border-radius:6px}
+.sw1{background:#3b4352 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M0 .5H8M.5 0V8' stroke='%23e9ecef' stroke-opacity='.55'/%3E%3C/svg%3E")}
+.sw2{background:#8d939b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Cpath d='M0 .5H6M.5 0V6' stroke='%23ffffff' stroke-opacity='.7'/%3E%3C/svg%3E")}
+.sw3{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:10px;background:var(--soft)}
+.sw3 i{border-radius:4px}
+.mcard h3{font-size:22px;font-weight:400;letter-spacing:-.8px}
+.mcard p{font-size:15px;line-height:1.6;color:var(--body)}
+.mcard ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;color:var(--body)}
+.mcard li{display:flex;gap:10px;align-items:baseline}
+.mcard li::before{content:"";width:6px;height:6px;border-radius:9px;background:var(--green);flex:none;transform:translateY(-1px)}
+.mcard .use{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:#6b7280}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:44px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;color:var(--body);background:#fff}
+
+/* promise quote */
+.quote{text-align:center;padding-top:96px;padding-bottom:96px}
+.qtrack{display:grid;max-width:1000px;margin:24px auto 0}
+.q{grid-area:1/1;opacity:0;transition:opacity .6s;pointer-events:none}
+.q.on{opacity:1;pointer-events:auto}
+.q p{font-size:clamp(28px,3.4vw,48px);font-weight:300;line-height:1.17;letter-spacing:-.04em;text-wrap:balance}
+.q small{display:block;margin-top:30px;font-size:12.8px;letter-spacing:1.02px;text-transform:uppercase;color:var(--char)}
+.quote .dots{justify-content:center;margin-top:34px}.quote .dots i{cursor:pointer;width:6px;height:6px}.quote .dots i.on{width:22px}
+
+/* monsoon band */
+.band{position:relative;min-height:576px;display:flex;align-items:center;padding:80px 69px;color:#fff}
+.band .ph{position:absolute;inset:0}
+.band .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,22,29,.88) 0%,rgba(18,22,29,.6) 50%,rgba(18,22,29,.2) 100%)}
+.band .in{position:relative;z-index:1;max-width:620px;display:grid;gap:18px;justify-items:start}
+.band h2{color:#fff}.band .lead{color:rgba(255,255,255,.76)}
+.band .fine{font-size:13px;color:rgba(255,255,255,.6)}
+.season{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.season span{font-size:12.5px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;color:rgba(255,255,255,.85)}
+
+/* faq */
+.faq{background:var(--soft)}
+.faq .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+.faq .head{margin:0;position:sticky;top:120px;align-self:start}
+details{border-bottom:1px solid var(--line);background:none}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:24px 0;font-size:19px;letter-spacing:-.5px;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:22px;height:22px;border-radius:99px;background:#fff;box-shadow:var(--sh);position:relative;margin-top:2px}
+summary i::before,summary i::after{content:"";position:absolute;left:6px;right:6px;top:10.5px;height:1px;background:var(--ink);transition:transform .3s}
+summary i::after{transform:rotate(90deg)}
+details[open] summary i::after{transform:rotate(0)}
+details p{padding:0 40px 26px 0;font-size:16px;line-height:1.65;color:var(--body)}
+
+/* estimate CTA */
+.cta{background:var(--char);color:#fff;padding:121px 69px}
+.cta .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:64px;align-items:start}
+.cta h2{color:#fff;font-size:clamp(34px,4.4vw,50px)}
+.cta .lead{color:rgba(255,255,255,.7);margin-top:18px}
+.contacts{display:grid;gap:14px;margin-top:40px;font-size:15px}
+.contacts a,.contacts div{display:flex;gap:14px;align-items:center;color:rgba(255,255,255,.85)}
+.contacts svg{width:18px;height:18px;flex:none;opacity:.7}
+form{background:#fff;color:var(--ink);border-radius:8px;padding:28px;display:grid;gap:14px}
+form h3{font-size:22px;font-weight:400;letter-spacing:-.8px}
+form .sub{font-size:14px;color:var(--body);margin-top:-6px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:13px;font-weight:500;color:var(--muted)}
+input,select,textarea{font-size:16px;border:1px solid #dfe2e6;border-radius:6px;padding:11px 12px;min-height:46px;background:#fff;width:100%}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:0;border-color:transparent}
+form .btn{justify-content:center;width:100%}
+.ok{display:none;font-size:14px;line-height:1.5;background:#eef8f2;border-radius:6px;padding:12px 14px;color:#1f5f41}
+.ok.show{display:block}.ok a{text-decoration:underline;font-weight:500}
+.err{color:#b42318;font-size:13px;display:none}.err.show{display:block}
+
+/* footer */
+.ft{background:var(--navy);color:#fff;padding:80px 69px 24px}
+.fcols{display:grid;grid-template-columns:1.5fr .8fr 1fr 1.4fr 1.3fr;gap:40px}
+.ft .logo b{color:#fff}.ft .logo small{color:#9aa1ab}
+.ft .tag{font-size:16px;line-height:24.8px;color:rgba(255,255,255,.58);margin-top:24px;max-width:270px}
+.fh{font-size:10.4px;line-height:16px;letter-spacing:1.87px;text-transform:uppercase;color:var(--faint);margin-bottom:18px}
+.fl{display:grid;gap:10px;font-size:13.28px;line-height:20.6px;color:rgba(255,255,255,.72)}
+.fl a:hover{color:#fff}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;font-size:13.28px;line-height:20.6px;color:rgba(255,255,255,.72)}
+.kv{overflow-wrap:anywhere;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:6px}
+.kv span:nth-child(odd){color:rgba(255,255,255,.5)}
+.fbot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:64px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:11.2px;line-height:17.4px;color:rgba(255,255,255,.45)}
+.fbot nav{display:flex;flex-wrap:wrap;gap:22px}
+.fbot a:hover{color:#fff}
+
+/* floating contact */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}
+.fab a{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:10px;background:#fff;font-size:13px;font-weight:500;box-shadow:0 .6px 1.6px -1.5px rgba(0,0,0,.17),0 2.3px 6px -3px rgba(0,0,0,.14),0 10px 26px -4.5px rgba(0,0,0,.08),inset 0 0 0 1px rgba(0,0,0,.06)}
+.fab a.wa{background:#1FA855;color:#fff}
+.fab svg{width:17px;height:17px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1100px){
+  .fcols{grid-template-columns:1fr 1fr 1fr}
+  .fcols>div:first-child{grid-column:1/-1}
+}
+@media (max-width:960px){
+  .nav{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px;border-bottom:1px solid #eee;transform:translateY(-130%);transition:transform .35s;z-index:-1}
+  .nav.open{transform:none}
+  .nav a{padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:16px}
+  .nav a::after{display:none}
+  .nav .tel{border-left:0;padding-left:0}
+  .burger{display:block}
+  .sec{padding:80px 24px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .proc .cols,.faq .cols,.cta .cols{grid-template-columns:1fr}
+  .proc .stick,.faq .head{position:static}
+  .step{min-height:0;padding-bottom:44px;opacity:1}
+  .why .grid3{margin-top:48px;align-items:stretch}
+  .tcard:nth-child(n){height:380px}
+  .hcard{display:none}
+  .band,.cta,.ft{padding-left:24px;padding-right:24px}
+  .feat{display:none}
+}
+@media (max-width:600px){
+  .hd{padding:0 16px}
+  .hero{margin:0 12px;height:auto;min-height:600px}
+  .hero .in{position:relative;left:auto;right:auto;bottom:auto;padding:200px 22px 28px}
+  .eyebrow{font-size:11px;letter-spacing:3.5px}
+  .sec,.stmt{padding:64px 16px}
+  .grid3,.row{grid-template-columns:1fr}
+  .head{margin-bottom:40px}
+  .slide{aspect-ratio:4/5}
+  .ctrl{left:12px;bottom:12px}
+  .below{flex-direction:column;gap:12px}
+  .steps{padding-left:24px}
+  .band{padding:64px 16px;min-height:520px}
+  .cta{padding:72px 16px}
+  form{padding:20px}
+  .ft{padding:64px 16px 90px}
+  .fcols{grid-template-columns:1fr 1fr}
+  .fcols>div:nth-child(4),.fcols>div:nth-child(5){grid-column:1/-1}
+  .fab a span{display:none}.fab a{padding:0 13px}
+  summary{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .stmt .w{color:#000}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 32 32">
+    <path d="M16 2.5 27 6.6v8.6c0 7-4.6 12.2-11 14.3C9.6 27.4 5 22.2 5 15.2V6.6L16 2.5Z" fill="#1B2029"/>
+    <g stroke="#fff" stroke-opacity=".55" stroke-width=".9"><path d="M9 9.5h14M8.4 13.5h15.2M8.6 17.5h14.8M9.6 21.5h12.8M11.5 7.6v16.5M16 6.2v20.2M20.5 7.6v16.5"/></g>
+    <circle cx="16" cy="13.5" r="2.4" fill="#2E9E6A" stroke="#1B2029" stroke-width="1"/>
+  </symbol>
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 3h3.5l1.6 4.4-2.3 1.5a11 11 0 0 0 7.3 7.3l1.5-2.3L21 15.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<header class="hd">
+  <a class="logo" href="#home" aria-label="Calicut Sky Tech home">
+    <svg><use href="#mark"/></svg>
+    <span><b>CALICUT SKY TECH</b><small>MOSQUITO PROOFING · SINCE 2000</small></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#home" class="on">Home<sup>01</sup></a>
+    <a href="#about">About<sup>02</sup></a>
+    <a href="#services">Services<sup>03</sup></a>
+    <a href="#work">Gallery<sup>04</sup></a>
+    <a href="#contact">Contact<sup>05</sup></a>
+    <a class="tel" href="tel:+919961510000">+91 99615 10000</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<section id="home" class="hero ph">
+  <img src="images/hero.jpg" alt="Bright living room with large windows open to greenery">
+  <div class="in">
+    <div class="eyebrow">Mosquito proofing since 2000</div>
+    <h1>Fresh Air In.<br>Mosquitoes Out.</h1>
+    <p>Aluminium-framed insect screens for windows, doors, ventilators, pergolas and balconies — made to measure and installed across Kerala.</p>
+    <a class="btn ch" href="#contact">Get Your Free Estimate <svg><use href="#arr"/></svg></a>
+  </div>
+  <aside class="hcard" aria-live="polite">
+    <div class="ph"><img id="hcImg" src="images/window.jpg" alt=""></div>
+    <h3 id="hcT">Skilled Installation</h3>
+    <p id="hcP">Made-to-measure frames fitted cleanly to every opening.</p>
+    <div class="dots" id="hcD"><i class="on"></i><i></i><i></i></div>
+  </aside>
+</section>
+
+<section id="about" class="stmt">
+  <p class="words">For 25 years, Calicut Sky Tech has been the mosquito-proofing company homeowners across Kozhikode and Malabar rely on.</p>
+  <p class="words">We fit aluminium-framed insect screens that keep out mosquitoes and small insects while still letting in air and light — elegant, washable, detachable and rustproof.</p>
+</section>
+
+<section id="services" class="sec svc">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Our services</span>
+      <h2>Screens For Every Opening In Your Home.</h2>
+      <p class="lead">From a single bedroom window to a resort's full block, every screen is measured on site, framed in aluminium and fitted by our own team.</p>
+    </div>
+    <div class="grid3" id="svcGrid"></div>
+    <div class="center"><a class="btn dk" href="https://wa.me/919961510000?text=Hi%20Calicut%20Sky%20Tech%2C%20please%20share%20your%20price%20guide." target="_blank" rel="noopener">Ask For The Price Guide</a></div>
+  </div>
+</section>
+
+<section id="work" class="sec">
+  <div class="wrap">
+    <div class="head c rv">
+      <span class="pill">Our work</span>
+      <h2>Homes, Resorts And Hospitals Across Kerala.</h2>
+      <p class="lead">Our screens suit houses, flats, resorts, factories and hospitals — anywhere people want open windows without the bites.</p>
+    </div>
+    <div class="slider rv">
+      <div class="track" id="track" tabindex="0" aria-label="Project gallery"></div>
+      <div class="ctrl">
+        <button id="prev" aria-label="Previous"><svg width="14" height="14" style="transform:scaleX(-1)"><use href="#arr"/></svg></button>
+        <span id="count">01 / 03</span>
+        <button id="next" aria-label="Next"><svg width="14" height="14"><use href="#arr"/></svg></button>
+      </div>
+      <div class="feat"><small>Application</small><b id="fT"></b><span id="fS"></span></div>
+    </div>
+    <div class="below">
+      <p id="fD"></p>
+      <div class="bars" id="bars"></div>
+    </div>
+    <p class="note">Sample photography for layout. CST's own before/after installation photos replace these.</p>
+  </div>
+</section>
+
+<section class="sec proc">
+  <div class="wrap cols">
+    <div class="stick">
+      <span class="pill dkp">Our approach</span>
+      <h2>From Free Estimate To Final Fitting.</h2>
+      <p class="lead">Every job follows the same four steps, so you know what happens next and what it costs before we begin.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="sec why">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="pill">Why Calicut Sky Tech</span>
+      <h2>Here’s Why Kerala Homes Trust Us.</h2>
+    </div>
+    <div class="grid3">
+      <article class="tcard rv"><div class="ph"><img src="images/why1.jpg" alt=""></div><div class="big">25+</div><h3>Years Of Experience</h3><p>Mosquito proofing since 2000 — a quarter-century of measuring, framing and fitting screens in Kerala homes.</p></article>
+      <article class="tcard rv"><div class="ph"><img src="images/why2.jpg" alt=""></div><h3>Branches Across Kerala</h3><p>Headquartered in Kakkodi, Kozhikode, with teams serving homes and businesses all over the state.</p></article>
+      <article class="tcard rv"><div class="ph"><img src="images/why3.jpg" alt=""></div><h3>Free Estimate, Honest Quote</h3><p>We visit, measure and recommend the right mesh for each opening, then install it ourselves. GST-registered business.</p></article>
+    </div>
+    <div class="center"><a class="btn dk" href="#contact">Get Your Free Estimate <svg><use href="#arr"/></svg></a></div>
+  </div>
+</section>
+
+<section class="sec mesh">
+  <div class="wrap">
+    <div class="head c rv">
+      <span class="pill">Mesh &amp; frames</span>
+      <h2>Choose The Right Mesh For Each Opening.</h2>
+      <p class="lead">All screens use aluminium frames that open, close and lift out easily for cleaning. The mesh is your choice.</p>
+    </div>
+    <div class="grid3">
+      <article class="mcard rv"><div class="swatch sw1"></div><h3>HDPE Mesh</h3><p>Light, flexible and economical. A clear view and good airflow for most windows and ventilators.</p><ul><li>Washable and detachable</li><li>Airy, near-invisible weave</li><li>Most economical option</li></ul><div class="use">Best for: bedroom &amp; living-room windows, ventilators</div></article>
+      <article class="mcard rv"><div class="swatch sw2"></div><h3>Stainless Steel Mesh</h3><p>Stronger, rustproof mesh for high-use openings and harder conditions.</p><ul><li>Rustproof and durable</li><li>Stands up to doors in daily use</li><li>Long service life</li></ul><div class="use">Best for: net doors, kitchens, balconies, commercial sites</div></article>
+      <article class="mcard rv"><div class="swatch sw3"><i style="background:#1B2029"></i><i style="background:#f2f2ef"></i><i style="background:#6d5a48"></i><i style="background:#9aa0a6"></i><i style="background:#3e4a3d"></i></div><h3>Powder-Coated Frames</h3><p>Aluminium frames in several colours, finished to match your windows, doors and woodwork.</p><ul><li>Elegant, clean finish</li><li>Matches new builds and renovations</li><li>Available on doors and windows</li></ul><div class="use">Best for: mosquito net doors, feature windows</div></article>
+    </div>
+    <div class="chips rv"><span>Elegant</span><span>Economical</span><span>Durable</span><span>Reliable</span><span>Washable</span><span>Detachable</span><span>Airy</span><span>Rustproof</span></div>
+  </div>
+</section>
+
+<section class="sec quote">
+  <span class="pill">Our promise</span>
+  <div class="qtrack" id="qtrack">
+    <div class="q on"><p>“Prevention is better than cure. A well-fitted screen stops the mosquito before it ever reaches your family.”</p><small>Calicut Sky Tech · Since 2000</small></div>
+    <div class="q"><p>“Open your windows at dusk again. Keep the breeze and the light — leave the mosquitoes outside.”</p><small>Our promise on every installation</small></div>
+    <div class="q"><p>“The professionals in mosquito proofing works — measured on site, made to fit, installed by our own team.”</p><small>25+ years across Kerala</small></div>
+  </div>
+  <div class="dots" id="qd"><i class="on" role="button" tabindex="0" aria-label="Quote 1"></i><i role="button" tabindex="0" aria-label="Quote 2"></i><i role="button" tabindex="0" aria-label="Quote 3"></i></div>
+  <!-- Replace with real Google reviews once collected (see Phase 2 of the growth plan). -->
+</section>
+
+<section class="band">
+  <div class="ph"><img src="images/band.jpg" alt=""></div>
+  <div class="in rv">
+    <span class="pill dkp">Pre-monsoon booking</span>
+    <h2>Monsoon-Proof Your Home Before The Rains.</h2>
+    <p class="lead">Dengue and malaria rise with the monsoon. Book your free site visit in April–May and have every window and door screened before June.</p>
+    <a class="btn lt" href="#contact">Book A Free Site Visit <svg><use href="#arr"/></svg></a>
+    <div class="season"><span>Apr–May · Pre-monsoon</span><span>Jun–Sep · Urgent installs</span><span>Onam · Home makeovers</span><span>Gulf holidays · NRI homes</span></div>
+    <p class="fine">Building in Kerala from the Gulf? We can measure, quote and install while you're away.</p>
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap cols">
+    <div class="head rv">
+      <span class="pill">Questions</span>
+      <h2>Good To Know Before We Visit.</h2>
+      <p class="lead">Can't find your answer? Message us on WhatsApp and we'll reply with photos and options.</p>
+    </div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <div class="cols">
+    <div class="rv">
+      <span class="pill dkp">Begin your project</span>
+      <h2 style="margin-top:18px">Let’s Keep Every Mosquito On The Other Side Of The Mesh.</h2>
+      <p class="lead">Tell us about your home and we'll arrange a free site estimate. Quickest reply on WhatsApp.</p>
+      <div class="contacts">
+        <a href="https://wa.me/919961510000" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>+91 99615 10000 · WhatsApp</a>
+        <a href="tel:+919447831995"><svg><use href="#ph"/></svg>+91 94478 31995</a>
+        <div><svg><use href="#pin"/></svg>17/735 D, Near KSEB Building, Cherukulam Road, Kakkodi, Kozhikode – 673 611</div>
+      </div>
+    </div>
+    <form id="est" novalidate>
+      <h3>Free Site Estimate</h3>
+      <p class="sub">Sends your details to us on WhatsApp.</p>
+      <div class="row">
+        <label>Your name<input id="fName" required autocomplete="name"></label>
+        <label>Phone<input id="fPhone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      </div>
+      <label>Location<input id="fLoc" placeholder="e.g. Kakkodi, Kozhikode" required></label>
+      <div class="row">
+        <label>No. of windows<input id="fWin" type="number" min="0" inputmode="numeric"></label>
+        <label>No. of doors<input id="fDoor" type="number" min="0" inputmode="numeric"></label>
+      </div>
+      <label>I'm interested in
+        <select id="fType">
+          <option>Window screens</option><option>Mosquito net doors</option><option>Ventilator screens</option>
+          <option>Pergola / courtyard net</option><option>Balcony enclosure</option><option>Commercial project</option><option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Anything else? (optional)<textarea id="fMsg" placeholder="New build, renovation, best time to visit…"></textarea></label>
+      <p class="err" id="fErr">Please add your name, phone and location.</p>
+      <button class="btn gr" type="submit"><svg><use href="#wa"/></svg>Send On WhatsApp</button>
+      <p class="ok" id="fOk">Your message is ready. <a id="fLink" href="#" target="_blank" rel="noopener">Open WhatsApp to send it</a> — attach a few photos of your windows and doors there for a faster quote.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="fcols">
+    <div>
+      <a class="logo" href="#home"><svg><use href="#mark"/></svg><span><b>CALICUT SKY TECH</b><small>MOSQUITO PROOFING · SINCE 2000</small></span></a>
+      <p class="tag">The professionals in mosquito proofing works. Prevention is better than cure.</p>
+    </div>
+    <div><div class="fh">Explore</div><div class="fl"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Gallery</a><a href="#contact">Contact</a></div></div>
+    <div><div class="fh">Services</div><div class="fl"><a href="#services">Window Screens</a><a href="#services">Net Doors</a><a href="#services">Ventilators</a><a href="#services">Pergola Nets</a><a href="#services">Balconies</a><a href="#services">Commercial</a></div></div>
+    <div><div class="fh">Service areas</div><div class="areas"><span>Kozhikode</span><span>Kakkodi</span><span>Feroke</span><span>Koyilandy</span><span>Vadakara</span><span>Malappuram</span><span>Kannur</span><span>Wayanad</span><span>Thrissur</span><span>All Kerala</span></div></div>
+    <div>
+      <div class="fh">Visit</div>
+      <div class="fl">
+        <span>17/735 D, Near KSEB Building,<br>Cherukulam Road, Kakkodi,<br>Kozhikode – 673 611</span>
+        <a href="https://wa.me/919961510000" target="_blank" rel="noopener">+91 99615 10000 (WhatsApp)</a>
+        <a href="tel:+919447831995">+91 94478 31995</a>
+        <div class="kv"><span>GSTIN</span><span>32DTLPS5788G1ZO</span><span>Estimate</span><span>Free site visit</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="fbot">
+    <span>© 2026 Calicut Sky Tech (CST). All rights reserved.</span>
+    <nav><span id="credits">Sample photos: Unsplash &amp; Wikimedia Commons</span><a href="#home">Back to top ↑</a></nav>
+  </div>
+</footer>
+
+<div class="fab">
+  <a href="tel:+919961510000" aria-label="Call +91 99615 10000"><svg><use href="#ph"/></svg><span>Call</span></a>
+  <a class="wa" href="https://wa.me/919961510000" target="_blank" rel="noopener" aria-label="WhatsApp +91 99615 10000"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const services = [
+  ['window', 'Window Insect Screens', 'Aluminium-framed screens for every window style — open, close and lift out for cleaning in seconds.'],
+  ['door', 'Mosquito Net Doors', 'Hinged and powder-coated net doors that keep the breeze flowing through sit-outs, kitchens and bedrooms.'],
+  ['vent', 'Ventilator Screens', 'Slim fixed screens that seal ventilators and wall gaps where mosquitoes slip in unnoticed.'],
+  ['pergola', 'Pergola Mosquito Nets', 'Mesh for open roofs, inner courtyards and sit-outs, so outdoor rooms stay usable after dusk.'],
+  ['balcony', 'Balcony Enclosures', 'Full balcony screening for flats — insect-free, child-safer and still open to the view.'],
+  ['commercial', 'Commercial Projects', 'Resorts, homestays, hospitals, clinics, factories and restaurants, screened room by room.']
+];
+$('#svcGrid').innerHTML = services.map(([img, t, d]) =>
+  `<article class="card rv"><div class="ph"><img src="images/${img}.jpg" alt="" loading="lazy"></div><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const work = [
+  ['work1', 'Courtyards & Open Roofs', 'Pergola net · Traditional and modern homes', 'Kerala homes love their open courtyards and sit-outs — and so do mosquitoes. A pergola mesh closes the roof opening without losing the rain-light and air that make the space.'],
+  ['work2', 'Resorts & Homestays', 'Commercial · Rooms, dining and verandas', 'Guests want windows open to the backwaters, not a night of bites. We screen rooms, restaurants and verandas in finishes that suit the property.'],
+  ['work3', 'Family Homes', 'Windows, doors & ventilators', 'New builds and renovations across Kozhikode and Malabar: every opening measured on site, every frame cut to fit, every screen removable for washing.']
+];
+const track = $('#track');
+track.innerHTML = work.map(([img, t], i) =>
+  `<div class="slide ph"><img src="images/${img}.jpg" alt="${esc(t)}" loading="lazy"></div>`).join('');
+$('#bars').innerHTML = work.map((_, i) => `<button aria-label="Show slide ${i + 1}"${i ? '' : ' class="on"'}></button>`).join('');
+let cur = 0;
+const showInfo = i => {
+  cur = i; const w = work[i];
+  $('#fT').textContent = w[1]; $('#fS').textContent = w[2]; $('#fD').textContent = w[3];
+  $('#count').textContent = `0${i + 1} / 0${work.length}`;
+  document.querySelectorAll('#bars button').forEach((b, j) => b.classList.toggle('on', j === i));
+};
+const go = i => { i = (i + work.length) % work.length; track.scrollTo({ left: track.clientWidth * i, behavior: 'smooth' }); showInfo(i); };
+$('#prev').addEventListener('click', () => go(cur - 1));
+$('#next').addEventListener('click', () => go(cur + 1));
+document.querySelectorAll('#bars button').forEach((b, i) => b.addEventListener('click', () => go(i)));
+track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
+let st; track.addEventListener('scroll', () => { clearTimeout(st); st = setTimeout(() => { const i = Math.round(track.scrollLeft / track.clientWidth); if (i !== cur) showInfo(i); }, 80); });
+showInfo(0);
+
+const steps = [
+  ['Free Site Estimate', 'We visit your home or site, measure every window, door, ventilator and open roof, and talk through what you need.'],
+  ['Choose Your Mesh', 'Compare HDPE, stainless steel and powder-coated options in your own light, and get a clear written quote.'],
+  ['Made To Measure', 'Aluminium frames are cut and assembled to your exact sizes, so each screen sits flush and opens smoothly.'],
+  ['Clean Installation', 'Our own team fits every screen, cleans up, and shows you how to open, detach and wash them. Annual mesh servicing available.']
+];
+$('#steps').innerHTML = steps.map(([t, d], i) =>
+  `<div class="step"><span>0${i + 1}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const faqs = [
+  ['HDPE or stainless steel mesh — which should I choose?', 'HDPE is light, airy and economical, and suits most windows and ventilators. Stainless steel is stronger and rustproof, so we recommend it for doors, kitchens, balconies and commercial sites. We will suggest the right mix during the free site visit.'],
+  ['Can I remove the screens to clean them?', 'Yes. Our aluminium-framed screens are detachable and washable. Lift them out, rinse with water and mild soap, let them dry and refit — no tools needed for most types.'],
+  ['How long does installation take?', 'It depends on the number of openings. After measurement, frames are made to your sizes, and most homes are fitted in a single visit. We confirm the timeline with your quote.'],
+  ['Do the screens block light or breeze?', 'No — that is the point. The fine mesh keeps out mosquitoes and small insects while still letting air and light through.'],
+  ['How much does it cost?', 'Pricing depends on the size, mesh type and frame finish. Ask us on WhatsApp for the current per-square-foot price guide, or book a free site estimate for an exact quote.'],
+  ['Do you work outside Kozhikode?', 'Yes. We are based in Kakkodi, Kozhikode, with branches serving homes, flats and commercial buildings across Kerala.'],
+  ['Do you offer servicing after installation?', 'Yes. We offer mesh cleaning and replacement, and can remind you each year before the monsoon.']
+];
+$('#faqList').innerHTML = faqs.map(([q, a], i) =>
+  `<details${i ? '' : ' open'}><summary>${q}<i aria-hidden="true"></i></summary><p>${a}</p></details>`).join('');
+
+/* missing photos fall back to the mesh pattern */
+document.querySelectorAll('.ph img').forEach(img => {
+  const fail = () => img.closest('.ph').classList.add('gone');
+  if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) fail();
+  img.addEventListener('error', fail);
+});
+
+/* hero card rotation */
+const hc = [
+  ['window', 'Skilled Installation', 'Made-to-measure frames fitted cleanly to every opening.'],
+  ['door', 'HDPE & Steel Mesh', 'Washable, detachable, rustproof options for every room.'],
+  ['pergola', 'Free Site Estimate', 'We measure, advise and quote at no cost to you.']
+];
+let hi = 0;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduce) setInterval(() => {
+  hi = (hi + 1) % hc.length; const [im, t, p] = hc[hi];
+  const img = $('#hcImg'); img.closest('.ph').classList.remove('gone'); img.src = `images/${im}.jpg`;
+  $('#hcT').textContent = t; $('#hcP').textContent = p;
+  document.querySelectorAll('#hcD i').forEach((d, j) => d.classList.toggle('on', j === hi));
+}, 4200);
+
+/* quotes */
+const qs = document.querySelectorAll('.q'), qd = document.querySelectorAll('#qd i');
+let qi = 0;
+const showQ = i => { qi = i; qs.forEach((q, j) => q.classList.toggle('on', j === i)); qd.forEach((d, j) => d.classList.toggle('on', j === i)); };
+qd.forEach((d, i) => { d.addEventListener('click', () => showQ(i)); d.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showQ(i); } }); });
+if (!reduce) setInterval(() => showQ((qi + 1) % qs.length), 6500);
+
+/* statement: words light up as you scroll */
+document.querySelectorAll('.stmt .words').forEach(p => {
+  p.innerHTML = p.textContent.split(' ').map(w => `<span class="w">${esc(w)}</span>`).join(' ');
+});
+const words = [...document.querySelectorAll('.stmt .w')];
+const lightWords = () => {
+  const vh = innerHeight;
+  words.forEach(w => { const r = w.getBoundingClientRect(); w.classList.toggle('lit', r.top < vh * 0.62); });
+};
+
+/* process: active step */
+const stepEls = [...document.querySelectorAll('.step')];
+const lightSteps = () => {
+  const mid = innerHeight * 0.55;
+  stepEls.forEach(s => { const r = s.getBoundingClientRect(); s.classList.toggle('on', r.top < mid); });
+};
+
+/* nav highlight */
+const secs = ['home', 'about', 'services', 'work', 'contact'].map(id => document.getElementById(id));
+const navA = [...document.querySelectorAll('.nav a:not(.tel)')];
+const lightNav = () => {
+  let k = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top < 140) k = i; });
+  navA.forEach((a, i) => a.classList.toggle('on', i === k));
+};
+let tick = false;
+const onScroll = () => { if (tick) return; tick = true; requestAnimationFrame(() => { lightWords(); lightSteps(); lightNav(); tick = false; }); };
+addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
+
+/* reveal */
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.rv').forEach(el => revealObs.observe(el));
+
+/* mobile nav */
+const nav = $('#nav'), burger = $('#burger');
+burger.addEventListener('click', () => { const o = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); burger.setAttribute('aria-expanded', false); } });
+
+/* estimate form -> WhatsApp message */
+$('#est').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $(id).value.trim();
+  if (!v('#fName') || !v('#fPhone') || !v('#fLoc')) { $('#fErr').classList.add('show'); $('#fOk').classList.remove('show'); return; }
+  $('#fErr').classList.remove('show');
+  const lines = [
+    'Hi Calicut Sky Tech, I would like a free site estimate.',
+    `Name: ${v('#fName')}`, `Phone: ${v('#fPhone')}`, `Location: ${v('#fLoc')}`,
+    `Windows: ${v('#fWin') || '-'}  Doors: ${v('#fDoor') || '-'}`, `Interested in: ${v('#fType')}`
+  ];
+  if (v('#fMsg')) lines.push(`Note: ${v('#fMsg')}`);
+  $('#fLink').href = 'https://wa.me/919961510000?text=' + encodeURIComponent(lines.join('\n'));
+  $('#fOk').classList.add('show');
+});
+}
+</script>
+</body>
+</html>
