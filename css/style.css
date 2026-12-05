@@ -61,7 +61,9 @@ h2{font-size:clamp(34px,4.4vw,50px);font-weight:400;line-height:1.04;letter-spac
 .hero .in{position:absolute;z-index:2;left:45px;bottom:45px;max-width:640px;color:#fff}
 .eyebrow{font-size:13px;line-height:20px;letter-spacing:5.72px;text-transform:uppercase;margin-bottom:10px}
 .hero .hl{font-size:clamp(42px,5.4vw,72px);font-weight:400;line-height:1.03;letter-spacing:.36px;margin:0;max-width:none;color:#fff}
-h1.eyebrow{font-weight:400}
+.hero .sub{font-size:clamp(19px,1.7vw,22px);line-height:1.35;color:#fff;margin:22px 0 10px}
+.hero .sub+p{margin-top:0}
+.hero strong{font-weight:600;color:#fff}
 .hero p{font-size:17px;line-height:1.5;margin:22px 0 28px;max-width:560px;color:rgba(255,255,255,.92)}
 .hcard{position:absolute;z-index:2;right:21px;bottom:45px;width:280px;background:#fff;border-radius:7px;padding:13px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .hcard .ph{height:139px;border-radius:6px}
